@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Game News — notícias, lançamentos e novidades do mundo dos jogos.">
+  <title>Game News | Notícias de Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="Game News - página inicial">GAME<span>NEWS</span></a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#menu">Menu</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#categorias">Categorias</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="menu">
+      <p class="eyebrow">NOTÍCIAS • LANÇAMENTOS • NOVIDADES</p>
+      <h1>Notícias de jogos</h1>
+      <p class="hero-text">Tudo o que você precisa saber sobre o mundo dos games em um só lugar.</p>
+
+      <form class="search-box" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">Pesquisar notícias</label>
+        <input id="searchInput" type="search" placeholder="Pesquisar notícias..." autocomplete="off">
+        <button type="submit" aria-label="Pesquisar">⌕</button>
+      </form>
+    </section>
+
+    <section class="news-section" aria-labelledby="latest-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EM DESTAQUE</p>
+          <h2 id="latest-title">Últimas notícias</h2>
+        </div>
+        <span class="result-count" id="resultCount">3 notícias</span>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-search="GTA VI Rockstar Games lançamento trailer ação aventura">
+          <div class="game-image image-gta" role="img" aria-label="Ilustração de uma cidade noturna inspirada em jogos de ação">
+            <span class="image-label">GTA VI</span>
+          </div>
+          <div class="card-content">
+            <span class="category">AÇÃO</span>
+            <h3>GTA VI ganha destaque entre os jogos mais aguardados</h3>
+            <p>Confira as principais novidades e expectativas da comunidade para o próximo grande lançamento.</p>
+            <a class="card-button" href="#noticia-gta">Ler notícia <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="news-card" data-search="Minecraft atualização aventura Mojang blocos">
+          <div class="game-image image-minecraft" role="img" aria-label="Ilustração colorida inspirada em um mundo de blocos">
+            <span class="image-label">MINECRAFT</span>
+          </div>
+          <div class="card-content">
+            <span class="category">AVENTURA</span>
+            <h3>Minecraft recebe novidades e movimenta a comunidade</h3>
+            <p>Veja o que está chegando ao jogo e quais mudanças estão chamando a atenção dos jogadores.</p>
+            <a class="card-button" href="#noticia-minecraft">Ler notícia <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="news-card" data-search="Elden Ring RPG atualização expansão FromSoftware fantasia">
+          <div class="game-image image-elden" role="img" aria-label="Ilustração de fantasia sombria inspirada em RPGs">
+            <span class="image-label">ELDEN RING</span>
+          </div>
+          <div class="card-content">
+            <span class="category">RPG</span>
+            <h3>Elden Ring continua recebendo atenção dos fãs de RPG</h3>
+            <p>Descubra as novidades do universo de fantasia e os assuntos mais comentados pelos jogadores.</p>
+            <a class="card-button" href="#noticia-elden">Ler notícia <span>→</span></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-results" id="noResults" hidden>Nenhuma notícia encontrada para essa pesquisa.</p>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div>
+        <p class="eyebrow">SOBRE O SITE</p>
+        <h2>Seu espaço para acompanhar o mundo dos games.</h2>
+      </div>
+      <p>
+        O Game News foi criado para reunir notícias, lançamentos e novidades
+        sobre jogos em uma interface simples, moderna e fácil de navegar.
+      </p>
+    </section>
+
+    <section class="categories-section" id="categorias">
+      <p class="eyebrow">EXPLORE</p>
+      <h2>Categorias</h2>
+      <div class="categories">
+        <a href="#acao">Ação</a>
+        <a href="#aventura">Aventura</a>
+        <a href="#rpg">RPG</a>
+        <a href="#esports">Esports</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>GAME<span>NEWS</span></strong>
+    <p>Notícias de jogos • Projeto desenvolvido a partir de um wireframe.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
